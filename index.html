@@ -55,7 +55,7 @@
 <header>
   <div class="brand">
     <h1>✈️ Aviation Weather Briefing</h1>
-    <div class="time">최종 업데이트: 2026-12-05 12:12 KST (050312Z)</div>
+    <div class="time">최종 업데이트: 2026-12-06 03:30 KST (051830Z)</div>
   </div>
   <div class="controls">
     <button class="btn" onclick="filterAirport('ALL')">전체 공항 보기</button>
@@ -70,36 +70,36 @@
         <span class="badge vfr">VFR</span>
       </div>
       <div class="tile-meta">
-        <div><span>WIND</span><strong>170°/04kt</strong></div>
-        <div><span>VIS</span><strong>10km+</strong></div>
-        <div><span>TEMP</span><strong>20°C / 15°C</strong></div>
-        <div><span>QNH</span><strong>Q1013</strong></div>
+        <div><span>WIND</span><strong>-</strong></div>
+        <div><span>VIS</span><strong>-</strong></div>
+        <div><span>TEMP</span><strong>-</strong></div>
+        <div><span>QNH</span><strong>-</strong></div>
       </div>
     </button>
     
     <button class="tile" onclick="filterAirport('RKSS')" data-icao="RKSS">
       <div class="tile-top">
         <span class="icao">RKSS</span>
-        <span class="badge mvfr">MVFR</span>
+        <span class="badge ifr">IFR</span>
       </div>
       <div class="tile-meta">
-        <div><span>WIND</span><strong>100°/09kt</strong></div>
-        <div><span>VIS</span><strong>5000m</strong></div>
-        <div><span>TEMP</span><strong>8°C / 8°C</strong></div>
-        <div><span>QNH</span><strong>Q1015</strong></div>
+        <div><span>WIND</span><strong>360°/08kt</strong></div>
+        <div><span>VIS</span><strong>4000m</strong></div>
+        <div><span>TEMP</span><strong>9°C / 9°C</strong></div>
+        <div><span>QNH</span><strong>Q1010</strong></div>
       </div>
     </button>
     
     <button class="tile" onclick="filterAirport('RKSI')" data-icao="RKSI">
       <div class="tile-top">
         <span class="icao">RKSI</span>
-        <span class="badge ifr">IFR</span>
+        <span class="badge vfr">VFR</span>
       </div>
       <div class="tile-meta">
-        <div><span>WIND</span><strong>070°/05kt</strong></div>
-        <div><span>VIS</span><strong>3000m</strong></div>
-        <div><span>TEMP</span><strong>7°C / 7°C</strong></div>
-        <div><span>QNH</span><strong>Q1014</strong></div>
+        <div><span>WIND</span><strong>-</strong></div>
+        <div><span>VIS</span><strong>-</strong></div>
+        <div><span>TEMP</span><strong>-</strong></div>
+        <div><span>QNH</span><strong>-</strong></div>
       </div>
     </button>
     
@@ -109,10 +109,10 @@
         <span class="badge vfr">VFR</span>
       </div>
       <div class="tile-meta">
-        <div><span>WIND</span><strong>VRB°/02kt</strong></div>
+        <div><span>WIND</span><strong>240°/03kt</strong></div>
         <div><span>VIS</span><strong>10km+</strong></div>
-        <div><span>TEMP</span><strong>17°C / 7°C</strong></div>
-        <div><span>QNH</span><strong>Q1017</strong></div>
+        <div><span>TEMP</span><strong>10°C / 9°C</strong></div>
+        <div><span>QNH</span><strong>Q1014</strong></div>
       </div>
     </button>
     
@@ -122,10 +122,10 @@
         <span class="badge vfr">VFR</span>
       </div>
       <div class="tile-meta">
-        <div><span>WIND</span><strong>040°/05kt</strong></div>
+        <div><span>WIND</span><strong>190°/21kt</strong></div>
         <div><span>VIS</span><strong>10km+</strong></div>
-        <div><span>TEMP</span><strong>15°C / 11°C</strong></div>
-        <div><span>QNH</span><strong>Q1020</strong></div>
+        <div><span>TEMP</span><strong>21°C / 16°C</strong></div>
+        <div><span>QNH</span><strong>Q1011</strong></div>
       </div>
     </button>
     
@@ -137,8 +137,8 @@
       <div class="tile-meta">
         <div><span>WIND</span><strong>160°/12kt</strong></div>
         <div><span>VIS</span><strong>10km+</strong></div>
-        <div><span>TEMP</span><strong>27°C / 21°C</strong></div>
-        <div><span>QNH</span><strong>Q1019</strong></div>
+        <div><span>TEMP</span><strong>24°C / 23°C</strong></div>
+        <div><span>QNH</span><strong>Q1016</strong></div>
       </div>
     </button>
     </div>
@@ -150,22 +150,19 @@
           <span class="badge vfr">VFR</span>
         </div>
         <div class="card-stats">
-          <span>WIND <b>170°/04kt</b></span>
-          <span>VIS <b>10km+</b></span>
-          <span>TEMP <b>20°C / 15°C</b></span>
-          <span>QNH <b>Q1013</b></span>
+          <span>WIND <b>-</b></span>
+          <span>VIS <b>-</b></span>
+          <span>TEMP <b>-</b></span>
+          <span>QNH <b>-</b></span>
         </div>
       </div>
       <div class="metar-box">
-        <div class="section-label">METAR (4건 전체 표시)</div>
-        <div class="metar-list"><div class="metar-line">METAR RKPC 050300Z 17004KT 360V170 9999 -RA BKN025 OVC080 20/15 Q1013 WS ALL RWY NOSIG</div>
-<div class="metar-line">METAR RKPC 050200Z 36004KT 9999 -RA BKN030 BKN120 19/15 Q1015 NOSIG</div>
-<div class="metar-line">METAR RKPC 050100Z 07006KT 020V110 9999 BKN035 BKN120 19/15 Q1016 NOSIG</div>
-<div class="metar-line">METAR RKPC 050000Z 30004KT 230V330 9999 BKN035 BKN120 17/13 Q1016 NOSIG</div></div>
+        <div class="section-label">METAR (1건 전체 표시)</div>
+        <div class="metar-list"><div class="metar-line">RKPC METAR 조회 오류: HTTP Error 502: Bad Gateway</div></div>
       </div>
       <div class="forecast-box">
         <div class="section-label">WINDY AIRPORT METEOGRAM <small>(클릭 시 확대 / 모바일 좌우 스크롤)</small></div>
-        <div class="img-scroll"><img src="images/RKPC.png?t=1796440490" alt="RKPC Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
+        <div class="img-scroll"><img src="images/RKPC.png?t=1796495598" alt="RKPC Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
       </div>
     </section>
     
@@ -173,26 +170,25 @@
       <div class="card-header">
         <div class="card-title">
           <h2>RKSS</h2>
-          <span class="badge mvfr">MVFR</span>
+          <span class="badge ifr">IFR</span>
         </div>
         <div class="card-stats">
-          <span>WIND <b>100°/09kt</b></span>
-          <span>VIS <b>5000m</b></span>
-          <span>TEMP <b>8°C / 8°C</b></span>
-          <span>QNH <b>Q1015</b></span>
+          <span>WIND <b>360°/08kt</b></span>
+          <span>VIS <b>4000m</b></span>
+          <span>TEMP <b>9°C / 9°C</b></span>
+          <span>QNH <b>Q1010</b></span>
         </div>
       </div>
       <div class="metar-box">
-        <div class="section-label">METAR (5건 전체 표시)</div>
-        <div class="metar-list"><div class="metar-line">METAR RKSS 050300Z 10009KT 070V130 5000 -RA BKN040 OVC070 08/08 Q1015 RERA NOSIG</div>
-<div class="metar-line">SPECI RKSS 050245Z 10007KT 5000 -RA BKN040 OVC070 08/08 Q1015 RERA NOSIG</div>
-<div class="metar-line">METAR RKSS 050200Z 12008KT 5000 RA BKN045 OVC070 08/07 Q1016 NOSIG</div>
-<div class="metar-line">METAR RKSS 050100Z 10007KT 060V120 9999 BKN045 OVC070 09/05 Q1016 NOSIG</div>
-<div class="metar-line">METAR RKSS 050000Z 10008KT CAVOK 08/05 Q1018 NOSIG</div></div>
+        <div class="section-label">METAR (4건 전체 표시)</div>
+        <div class="metar-list"><div class="metar-line">METAR RKSS 051800Z 36008KT 4000 -RA SCT005 BKN025 OVC060 09/09 Q1010 NOSIG</div>
+<div class="metar-line">METAR RKSS 051700Z 36007KT 4000 -RA SCT005 BKN025 OVC060 09/09 Q1009 NOSIG</div>
+<div class="metar-line">METAR RKSS 051600Z 34006KT 4000 BR SCT008 BKN025 OVC060 09/09 Q1008 NOSIG</div>
+<div class="metar-line">METAR RKSS 051500Z 34005KT 4000 BR SCT008 BKN025 OVC060 09/09 Q1008 NOSIG</div></div>
       </div>
       <div class="forecast-box">
         <div class="section-label">WINDY AIRPORT METEOGRAM <small>(클릭 시 확대 / 모바일 좌우 스크롤)</small></div>
-        <div class="img-scroll"><img src="images/RKSS.png?t=1796440490" alt="RKSS Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
+        <div class="img-scroll"><img src="images/RKSS.png?t=1796495598" alt="RKSS Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
       </div>
     </section>
     
@@ -200,29 +196,22 @@
       <div class="card-header">
         <div class="card-title">
           <h2>RKSI</h2>
-          <span class="badge ifr">IFR</span>
+          <span class="badge vfr">VFR</span>
         </div>
         <div class="card-stats">
-          <span>WIND <b>070°/05kt</b></span>
-          <span>VIS <b>3000m</b></span>
-          <span>TEMP <b>7°C / 7°C</b></span>
-          <span>QNH <b>Q1014</b></span>
+          <span>WIND <b>-</b></span>
+          <span>VIS <b>-</b></span>
+          <span>TEMP <b>-</b></span>
+          <span>QNH <b>-</b></span>
         </div>
       </div>
       <div class="metar-box">
-        <div class="section-label">METAR (8건 전체 표시)</div>
-        <div class="metar-list"><div class="metar-line">METAR RKSI 050300Z 07005KT 030V120 3000 RA BKN035 OVC080 07/07 Q1014 NOSIG</div>
-<div class="metar-line">METAR RKSI 050230Z 08006KT 040V100 4500 RA BKN040 OVC080 07/07 Q1015 NOSIG</div>
-<div class="metar-line">METAR RKSI 050200Z 12006KT 080V170 5000 -RA BKN040 OVC080 08/06 Q1016 NOSIG</div>
-<div class="metar-line">METAR RKSI 050130Z 10007KT 060V130 8000 -RA BKN040 OVC080 09/05 Q1016 NOSIG</div>
-<div class="metar-line">METAR RKSI 050100Z 07007KT 040V100 9999 -RA SCT040 OVC080 09/05 Q1015 NOSIG</div>
-<div class="metar-line">METAR RKSI 050030Z 09007KT 060V120 9999 -RA SCT040 OVC070 08/05 Q1017 NOSIG</div>
-<div class="metar-line">METAR RKSI 050000Z 11007KT 080V140 CAVOK 09/04 Q1018 NOSIG</div>
-<div class="metar-line">METAR RKSI 042330Z 10006KT 060V130 CAVOK 08/04 Q1017 NOSIG</div></div>
+        <div class="section-label">METAR (1건 전체 표시)</div>
+        <div class="metar-list"><div class="metar-line">RKSI METAR 조회 오류: HTTP Error 502: Bad Gateway</div></div>
       </div>
       <div class="forecast-box">
         <div class="section-label">WINDY AIRPORT METEOGRAM <small>(클릭 시 확대 / 모바일 좌우 스크롤)</small></div>
-        <div class="img-scroll"><img src="images/RKSI.png?t=1796440490" alt="RKSI Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
+        <div class="img-scroll"><img src="images/RKSI.png?t=1796495598" alt="RKSI Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
       </div>
     </section>
     
@@ -233,26 +222,25 @@
           <span class="badge vfr">VFR</span>
         </div>
         <div class="card-stats">
-          <span>WIND <b>VRB°/02kt</b></span>
+          <span>WIND <b>240°/03kt</b></span>
           <span>VIS <b>10km+</b></span>
-          <span>TEMP <b>17°C / 7°C</b></span>
-          <span>QNH <b>Q1017</b></span>
+          <span>TEMP <b>10°C / 9°C</b></span>
+          <span>QNH <b>Q1014</b></span>
         </div>
       </div>
       <div class="metar-box">
-        <div class="section-label">METAR (8건 전체 표시)</div>
-        <div class="metar-list"><div class="metar-line">METAR RJAA 050300Z VRB02KT 9999 FEW030 17/07 Q1017 BECMG 12005KT</div>
-<div class="metar-line">METAR RJAA 050230Z 17003KT 100V210 9999 FEW030 17/06 Q1017 NOSIG</div>
-<div class="metar-line">METAR RJAA 050200Z 20004KT 130V260 9999 FEW030 16/07 Q1018 NOSIG</div>
-<div class="metar-line">METAR RJAA 050130Z 17003KT 120V220 9999 FEW030 16/07 Q1018 NOSIG</div>
-<div class="metar-line">METAR RJAA 050100Z 13004KT 100V170 9999 FEW030 15/08 Q1018 NOSIG</div>
-<div class="metar-line">METAR RJAA 050030Z 10003KT 050V150 9999 FEW030 14/08 Q1018 NOSIG</div>
-<div class="metar-line">METAR RJAA 050000Z VRB01KT CAVOK 12/07 Q1018 BECMG FM0100 16005KT</div>
-<div class="metar-line">METAR RJAA 042330Z 36003KT CAVOK 10/05 Q1018 NOSIG</div></div>
+        <div class="section-label">METAR (7건 전체 표시)</div>
+        <div class="metar-list"><div class="metar-line">METAR RJAA 051800Z AUTO 24003KT 210V280 9999 NSC 10/09 Q1014 NOSIG</div>
+<div class="metar-line">METAR RJAA 051730Z AUTO 26004KT 9999 FEW025 SCT180 BKN220 11/09 Q1015 NOSIG</div>
+<div class="metar-line">METAR RJAA 051700Z AUTO 31004KT 9999 FEW011 SCT160 BKN230 11/09 Q1015 NOSIG</div>
+<div class="metar-line">METAR RJAA 051630Z AUTO 30005KT 9999 BKN011 BKN027 11/09 Q1015 BECMG 22004KT FEW010 BKN020</div>
+<div class="metar-line">METAR RJAA 051600Z AUTO 29004KT 250V320 9999 BKN031 11/09 Q1015 NOSIG</div>
+<div class="metar-line">METAR RJAA 051530Z AUTO 29006KT 9999 FEW019 SCT029 11/10 Q1016 BECMG 22004KT</div>
+<div class="metar-line">METAR RJAA 051500Z AUTO 29005KT 9999 BKN028 11/10 Q1016 BECMG 22004KT</div></div>
       </div>
       <div class="forecast-box">
         <div class="section-label">WINDY AIRPORT METEOGRAM <small>(클릭 시 확대 / 모바일 좌우 스크롤)</small></div>
-        <div class="img-scroll"><img src="images/RJAA.png?t=1796440490" alt="RJAA Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
+        <div class="img-scroll"><img src="images/RJAA.png?t=1796495598" alt="RJAA Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
       </div>
     </section>
     
@@ -263,26 +251,25 @@
           <span class="badge vfr">VFR</span>
         </div>
         <div class="card-stats">
-          <span>WIND <b>040°/05kt</b></span>
+          <span>WIND <b>190°/21kt</b></span>
           <span>VIS <b>10km+</b></span>
-          <span>TEMP <b>15°C / 11°C</b></span>
-          <span>QNH <b>Q1020</b></span>
+          <span>TEMP <b>21°C / 16°C</b></span>
+          <span>QNH <b>Q1011</b></span>
         </div>
       </div>
       <div class="metar-box">
-        <div class="section-label">METAR (8건 전체 표시)</div>
-        <div class="metar-list"><div class="metar-line">METAR RJBB 050300Z 04005KT 9999 FEW030 SCT080 15/11 Q1020 NOSIG</div>
-<div class="metar-line">METAR RJBB 050230Z 03006KT 9999 FEW030 SCT/// 15/11 Q1021 NOSIG</div>
-<div class="metar-line">METAR RJBB 050200Z 04006KT 9999 FEW030 15/10 Q1021 NOSIG</div>
-<div class="metar-line">METAR RJBB 050130Z 04005KT 9999 FEW030 14/10 Q1022 NOSIG</div>
-<div class="metar-line">METAR RJBB 050100Z 03006KT 9999 FEW035 SCT/// 13/10 Q1022 NOSIG</div>
-<div class="metar-line">METAR RJBB 050030Z 03006KT 9999 FEW030 14/10 Q1022 NOSIG</div>
-<div class="metar-line">METAR RJBB 050000Z 04003KT 9999 FEW025 14/10 Q1022 NOSIG</div>
-<div class="metar-line">METAR RJBB 042330Z VRB02KT 9999 FEW025 13/10 Q1022 NOSIG</div></div>
+        <div class="section-label">METAR (7건 전체 표시)</div>
+        <div class="metar-list"><div class="metar-line">METAR RJBB 051800Z AUTO 19021KT 9999 NSC 21/16 Q1011 BECMG 20024G34KT</div>
+<div class="metar-line">METAR RJBB 051730Z AUTO 19020KT 9999 NSC 21/16 Q1012 BECMG 20024G34KT</div>
+<div class="metar-line">METAR RJBB 051700Z AUTO 19020KT 9999 NSC 21/16 Q1013 TEMPO 20024G34KT</div>
+<div class="metar-line">METAR RJBB 051630Z AUTO 18020KT 9999 FEW026 OVC170 20/16 Q1013 TEMPO 20024G34KT</div>
+<div class="metar-line">METAR RJBB 051600Z AUTO 19021G32KT 9999 FEW026 BKN160 OVC170 20/16 Q1013 NOSIG</div>
+<div class="metar-line">METAR RJBB 051530Z AUTO 19022KT 9999 NSC 20/15 Q1013 TEMPO 20024G34KT</div>
+<div class="metar-line">METAR RJBB 051500Z AUTO 19022KT 9999 FEW007 BKN130 OVC150 20/15 Q1013 NOSIG</div></div>
       </div>
       <div class="forecast-box">
         <div class="section-label">WINDY AIRPORT METEOGRAM <small>(클릭 시 확대 / 모바일 좌우 스크롤)</small></div>
-        <div class="img-scroll"><img src="images/RJBB.png?t=1796440490" alt="RJBB Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
+        <div class="img-scroll"><img src="images/RJBB.png?t=1796495598" alt="RJBB Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
       </div>
     </section>
     
@@ -295,24 +282,23 @@
         <div class="card-stats">
           <span>WIND <b>160°/12kt</b></span>
           <span>VIS <b>10km+</b></span>
-          <span>TEMP <b>27°C / 21°C</b></span>
-          <span>QNH <b>Q1019</b></span>
+          <span>TEMP <b>24°C / 23°C</b></span>
+          <span>QNH <b>Q1016</b></span>
         </div>
       </div>
       <div class="metar-box">
-        <div class="section-label">METAR (8건 전체 표시)</div>
-        <div class="metar-list"><div class="metar-line">METAR ROAH 050300Z 16012KT 9999 FEW020 SCT/// 27/21 Q1019</div>
-<div class="metar-line">METAR ROAH 050230Z 16013KT 9999 FEW020 27/21 Q1019</div>
-<div class="metar-line">METAR ROAH 050200Z 16012KT 9999 FEW019 27/22 Q1020</div>
-<div class="metar-line">METAR ROAH 050130Z 16011KT 9999 FEW019 27/22 Q1020</div>
-<div class="metar-line">METAR ROAH 050100Z 15011KT 9999 FEW017 26/21 Q1020</div>
-<div class="metar-line">METAR ROAH 050030Z 15011KT 9999 FEW019 26/22 Q1020</div>
-<div class="metar-line">METAR ROAH 050000Z 15011KT 9999 FEW017 25/22 Q1019</div>
-<div class="metar-line">METAR ROAH 042330Z 14007KT 9999 FEW017 SCT/// 24/22 Q1019</div></div>
+        <div class="section-label">METAR (7건 전체 표시)</div>
+        <div class="metar-list"><div class="metar-line">METAR ROAH 051800Z AUTO 16012KT 9999 FEW012 24/23 Q1016</div>
+<div class="metar-line">METAR ROAH 051730Z AUTO 16012KT 9999 NCD 24/23 Q1016</div>
+<div class="metar-line">METAR ROAH 051700Z AUTO 16012KT 9999 FEW013 25/23 Q1016</div>
+<div class="metar-line">METAR ROAH 051630Z AUTO 16013KT 9999 FEW014 25/23 Q1016</div>
+<div class="metar-line">METAR ROAH 051600Z AUTO 15011KT 9999 FEW041 24/23 Q1017</div>
+<div class="metar-line">METAR ROAH 051530Z AUTO 16011KT 9999 SCT015 SCT042 BKN044 25/23 Q1017</div>
+<div class="metar-line">METAR ROAH 051500Z AUTO 16011KT 9999 FEW016 25/23 Q1017</div></div>
       </div>
       <div class="forecast-box">
         <div class="section-label">WINDY AIRPORT METEOGRAM <small>(클릭 시 확대 / 모바일 좌우 스크롤)</small></div>
-        <div class="img-scroll"><img src="images/ROAH.png?t=1796440490" alt="ROAH Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
+        <div class="img-scroll"><img src="images/ROAH.png?t=1796495598" alt="ROAH Meteogram" onclick="openModal(this.src)" loading="lazy"></div>
       </div>
     </section>
     </div>
